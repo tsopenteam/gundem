@@ -134824,6 +134824,166 @@
                     ]
                 }
             ]
+        },
+        {
+            "year": "2026",
+            "count": 47,
+            "totalCount": 812,
+            "uploadDate": "28.11.2026",
+            "podcastLink": "https://teknoseyir.com/yuklemeler/podcast/2026/11/hgd_812_ses.mp3",
+            "videoLink": "https://www.youtube.com/watch?v=rPIfdVr0JwU",
+            "siteLink": "https://teknoseyir.com/haftalik-gundem-degerlendirmesi-812",
+            "rangeFirstDate": "23.11.2026",
+            "rangeLastDate": "28.11.2026",
+            "podcastTime": 2718,
+            "titlePodcast": "Teknoseyir Haftalık Gündem Değerlendirmesi 2026/47 (23 - 28 Kasım 2026)",
+            "explanationPodcast": "",
+            "content": [
+                {
+                    "contentText": "NVIDIA’da başa dönüldü, başkan Huang tekrar görevde.",
+                    "contentLink": [
+                        "https://edition.cnn.com/2026/11/23/business/live-news/jensen-huang-reinstated-as-ceo-of-nvidia"
+                    ]
+                },
+                {
+                    "contentText": "NVIDIA, oyunculara yönelik GPU’ların üretimini yine azaltıyor.",
+                    "contentLink": [
+                        "https://wccftech.com/nvidia-notifies-board-partners-of-20-30-reduction-in-gaming-gpu-supply/"
+                    ]
+                },
+                {
+                    "contentText": "AMD’de 9070XT’nin pahalı modellerini üretmeyi bırakabilir.",
+                    "contentLink": [
+                        "https://en.gamegpu.com/news/zhelezo/amd-zaplanirovala-snyatie-s-proizvodstva-radeon-rx-9070-xt-v-nachale-2027-goda"
+                    ]
+                },
+                {
+                    "contentText": "Bellek fiyatlarına yönelik olumlu tahmin: 2027 ortasında fiyatlar düşebilir",
+                    "contentLink": [
+                        "https://respawnfirst.com/dramatic-drop-in-memory-prices-expected-by-mid-2027/"
+                    ]
+                },
+                {
+                    "contentText": "Amerika’dan Huawei aleyhinde bir dizi mahkeme kararı.",
+                    "contentLink": [
+                        "https://www.aljazeera.com/news/2026/11/25/us-court-convicts-huawei-of-theft-a-history-of-chinese-firms-global-woes"
+                    ]
+                },
+                {
+                    "contentText": "Tarihi kesintiden sonra Microsoft, kırmızı alarm durumunda.",
+                    "contentLink": [
+                        "https://www.channelnewsasia.com/business/exclusive-microsoft-declares-code-red-after-historic-outage-internal-memos-show-6579111"
+                    ]
+                },
+                {
+                    "contentText": "Windows cephesinde 32-bit uygulamaların geleceği karanlık.",
+                    "contentLink": [
+                        "https://www.windowslatest.com/2026/11/23/32-bit-apps-days-are-numbered-as-microsoft-strips-support-bit-by-bit-starting-with-windows-server-2028-but-windows-11-is-safe-for-now/"
+                    ]
+                },
+                {
+                    "contentText": "Microsoft, Bluetooth üzerinden dosya aktarımını kaldırıyor.",
+                    "contentLink": [
+                        "https://www.windowscentral.com/microsoft/windows-11/microsoft-is-deprecating-windows-11s-ability-to-transfer-files-over-bluetooth-mtp-over-bluetooth-may-be-removed-in-the-future"
+                    ]
+                },
+                {
+                    "contentText": "Microsoft da RTX Spark’lı Mini PC çıkarıyor: Surface RTX Spark Dev Box",
+                    "contentLink": [
+                        "https://www.notebookcheck.net/Microsoft-releases-compact-RTX-Spark-mini-PC-with-128-GB-RAM-and-6-144-CUDA-cores.1459168.0.html"
+                    ]
+                },
+                {
+                    "contentText": "1Password sistemlerine sızıldı, kullanıcı verileri güvende.",
+                    "contentLink": [
+                        "https://1password.com/blog/update-on-nov-2026-security-incident"
+                    ]
+                },
+                {
+                    "contentText": "Hackerler, ABD ordusunun Cloud One sistemine sızdı.",
+                    "contentLink": [
+                        "https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/"
+                    ]
+                },
+                {
+                    "contentText": "“Hello Again TPM araştırması”, TPM güvenliğini sorguluyor.",
+                    "contentLink": [
+                        "https://brandefense.io/security-news/hello-again-tpm-device-loss-response/"
+                    ]
+                },
+                {
+                    "contentText": "SAP, en az 10000 kişiyi işten çıkartacak.",
+                    "contentLink": [
+                        "https://economictimes.indiatimes.com/news/new-updates/sap-layoffs-2026-at-least-10000-jobs-under-threat-as-company-reshapes-business-for-ai-check-affected-departments-and-key-details/articleshow/136208796.cms?from=mdr"
+                    ]
+                },
+                {
+                    "contentText": "Devfest İstanbul 2026, 19 Aralık’ta gerçekleşecek.",
+                    "contentLink": [
+                        "https://devfest.istanbul/"
+                    ]
+                },
+                {
+                    "contentText": "YouTube, Akıllı TVler üzerinden gelen izlemeleri daha yüksek sayacak.",
+                    "contentLink": [
+                        "https://support.google.com/youtube/thread/472646918"
+                    ]
+                },
+                {
+                    "contentText": "MSI, Claw’un başarılarını kutluyor.",
+                    "contentLink": [
+                        "https://us.msi.com/news/detail/MSI-Claw-8-EX-AI--Named--Best-High-Performance--Handheld-Gaming-PC-by-PC-Gamer--Securing-29-Global-Media-Awards-150333"
+                    ]
+                },
+                {
+                    "contentText": "TP-Link’ten video görüşme olanağı sunan güvenlik kamerası: Tapo C825",
+                    "contentLink": [
+                        "https://www.notebookcheck.net/TP-Link-launches-new-security-camera-with-a-touchscreen-for-video-calls.1460017.0.html"
+                    ]
+                },
+                {
+                    "contentText": "Yapay zeka, diskete sığdı.",
+                    "contentLink": [
+                        "https://wccftech.com/claude-fable-5-2-opus-5-5-tiny-2-1-ai-model-floppy-disk/?fbclid=Iwb21leAVzm0NjbGNrBXObQGV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf7SOyAl_Qea4oOCcpsKz1hqtGnh89JAg-nrYe0H4-xk4tCmqnnFdWJPvVL_o_aem_LNrUk1ct9_N1u-cePXF36g"
+                    ]
+                },
+                {
+                    "contentText": "TeknoSeyir Takipçilerinden: Ok Bulmaca Orbit",
+                    "contentLink": [
+                        "https://play.google.com/store/apps/details?id=com.orbitlab.okpuzzle"
+                    ]
+                },
+                {
+                    "contentText": "TeknoSeyir Takipçilerinden: Your Launcher",
+                    "contentLink": [
+                        "https://play.google.com/store/apps/details?id=com.yourlauncher.customsmart"
+                    ]
+                },
+                {
+                    "contentText": "YZ üretimi oyunlar, Atari Homebrew Awards yarışmasını iptal ettirtti.",
+                    "contentLink": [
+                        "https://www.timeextension.com/news/2026/11/i-saw-no-path-forward-atari-homebrew-awards-cancelled-following-flood-of-ai-made-games"
+                    ]
+                },
+                {
+                    "contentText": "Atari efsanesi Howard Scott Warshaw: 1983 krizi tekrarlanacak",
+                    "contentLink": [
+                        "https://www.timeextension.com/news/2026/11/atari-veteran-draws-worrying-parallels-between-the-video-game-crash-of-83-and-todays-flood-of-genai-slop"
+                    ]
+                },
+                {
+                    "contentText": "Legacy Games platformu kapanıyor.",
+                    "contentLink": [
+                        "https://legacygames.com/legacy-games-closure-faq-everything-you-need-to-know/"
+                    ]
+                },
+                {
+                    "contentText": "FC27, ölmüş spikeri sesiyle yaşatacak.",
+                    "contentLink": [
+                        "https://www.eurogamer.net/ea-sports-fc27-dead-commentator-ai"
+                    ]
+                }
+            ]
         }
     ]
 }
