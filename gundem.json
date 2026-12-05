@@ -134984,6 +134984,168 @@
                     ]
                 }
             ]
+        },
+        {
+            "year": "2026",
+            "count": 48,
+            "totalCount": 813,
+            "uploadDate": "05.12.2026",
+            "podcastLink": "https://teknoseyir.com/yuklemeler/podcast/2026/12/hgd_813_ses.mp3",
+            "videoLink": "https://www.youtube.com/watch?v=tFBFOkjYHBo",
+            "siteLink": "https://teknoseyir.com/haftalik-gundem-degerlendirmesi-813",
+            "rangeFirstDate": "30.11.2026",
+            "rangeLastDate": "05.12.2026",
+            "podcastTime": 2934,
+            "titlePodcast": "Teknoseyir Haftalık Gündem Değerlendirmesi 2026/48 (30 Kasım - 5 Aralık 2026)",
+            "explanationPodcast": "",
+            "content": [
+                {
+                    "contentText": "Turk.net üzerine söylentiler, kullanıcıları tedirgin etmekte.",
+                    "contentLink": [
+                        "https://t24.com.tr/gundem/turknette-yaklasik-400-calisan-isten-cikarildi-kasim-maaslarinin-odenmedigi-tazminata-taksit-dayatmasinin-yapildigi-iddiasi,1362289?_t=1796336564295"
+                    ]
+                },
+                {
+                    "contentText": "Hifilife, markalarını basınla tanıştırdı.",
+                    "contentLink": []
+                },
+                {
+                    "contentText": "Mastercard Türkiye Yapay Zeka Araştırması 2026 sonuçları açıklandı.",
+                    "contentLink": [
+                        "https://www.aa.com.tr/tr/isdunyasi/finans/mastercard-turkiye-yapay-zeka-arastirmasinin-sonuclari-paylasildi/705958"
+                    ]
+                },
+                {
+                    "contentText": "RSA-2048 şifreleme sistemi üzerine iddialar, haftaya damgasını vurdu.",
+                    "contentLink": [
+                        "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/"
+                    ]
+                },
+                {
+                    "contentText": "İngiltere’de Xerox yazıcıların üzerindeki QR kod, kullanıcılara porno sürprizi yaşattı.",
+                    "contentLink": [
+                        "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/"
+                    ]
+                },
+                {
+                    "contentText": "AMD, masaüstü sistemler için yeni Ryzen 8000 ve Ryzen Pro 8000 işlemcileri duyurdu.",
+                    "contentLink": [
+                        "https://wccftech.com/amd-expands-am5-lineup-by-introducing-new-ryzen-8000-and-ryzen-pro-8000-processors/?fbclid=IwY2xjawV88m9leHRuA2FlbQIxMABwZG9mBWJyaWQRMXZ6TXN1aEViUHNRVnVLRWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfONgg09D8gfQUBjSoOc0yy4b7NheoFA0lBzBfHr5j1eXm61ohssceOsusW7k_aem_aEdTCZpUhkC3OIKX26QCUg"
+                    ]
+                },
+                {
+                    "contentText": "AMD tarafından tepki çekecek açıklama: PC satışları düşerse sunuculara daha çok RAM kalır.",
+                    "contentLink": [
+                        "https://wccftech.com/amd-cto-mark-papermaster-fewer-pc-purchases-free-up-memory-server/"
+                    ]
+                },
+                {
+                    "contentText": "Intel, Core Ultra 4 serisi işlemcilerin tüm modellerini aynı tarihte duyurabilir.",
+                    "contentLink": [
+                        "https://wccftech.com/intel-expected-to-launch-the-entire-core-ultra-series-4-with-6-28-cores-skus-the-same-day/?fbclid=Iwb21leAV_e9ljbGNrBX971mV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf9eZ9T6rvWyvyqGvvGkykGfvY1_1osY6wyOBApn3HURmmLUgoSJvJX-S7vPQ_aem_iwV_EbQknwg8qxISAHpcGA"
+                    ]
+                },
+                {
+                    "contentText": "CXMT, 32Gbit DDR5 bellek yongalarının seri üretimine başlıyor.",
+                    "contentLink": [
+                        "https://www.techpowerup.com/355352/cxmt-starts-32-gb-ddr5-memory-volume-production"
+                    ]
+                },
+                {
+                    "contentText": "Micron, 64GB kapasiteli DDR5-8000 modüllerini hazırladı, daha yüksek hızlar yolda.",
+                    "contentLink": [
+                        "https://www.techpowerup.com/355411/micron-unveils-industrys-first-1-gamma-64-gb-ddr5-csodimm-and-cudimm-modules?shem=dsdf,sharefoc,agadiscoversdl,adpse,,sh/x/discover/m1/4"
+                    ]
+                },
+                {
+                    "contentText": "NVIDIA, GeForce RTX 6000 serisinin çıkışını planlamakta.",
+                    "contentLink": [
+                        "https://wccftech.com/nvidia-starts-preparing-next-gen-geforce-rtx-60-rubin-gpus/"
+                    ]
+                },
+                {
+                    "contentText": "Çalışmalarıyla CD ve DVD’nin yaratılmasını sağlayan fizikçi James Torrance Russell vefat etti.",
+                    "contentLink": [
+                        "https://www.tbsnews.net/world/james-russell-inventor-whose-work-paved-way-cds-and-dvds-dies-aged-95-1618066"
+                    ]
+                },
+                {
+                    "contentText": "Blu-ray filmler raflara dönüyor.",
+                    "contentLink": [
+                        "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/"
+                    ]
+                },
+                {
+                    "contentText": "İki milyar kayıt içeren yeni bir şifre sızıntısı",
+                    "contentLink": [
+                        "https://www.expressvpn.com/research/2billion-credentials-exposed"
+                    ]
+                },
+                {
+                    "contentText": "Microsoft, DirectX’i güncelledi.",
+                    "contentLink": [
+                        "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/"
+                    ]
+                },
+                {
+                    "contentText": "TCL, SQD-MiniLED görüntü panelleriyle rekabeti hızlandırmakta.",
+                    "contentLink": []
+                },
+                {
+                    "contentText": "TeknoSeyir Takipçilerinden: Checkpointr",
+                    "contentLink": [
+                        "http://checkpointr.com/"
+                    ]
+                },
+                {
+                    "contentText": "ChatGPT, 4 yıldır hayatımızda.",
+                    "contentLink": [
+                        "https://finance.biggo.com/news/ff89c5c2-fb84-49aa-b4eb-f1b46d35d301"
+                    ]
+                },
+                {
+                    "contentText": "2026 yılının kelimesi: Slopaganda",
+                    "contentLink": [
+                        "https://www.inc.com/michael-tasner/oxford-word-of-the-year-slopaganda-ai-marketing-brand-trust/91446397"
+                    ]
+                },
+                {
+                    "contentText": "Steam Next Fest Şubat 2027, yapılmayacak.",
+                    "contentLink": [
+                        "https://store.steampowered.com/news/group/4145017/view/696530069632320391?l=english"
+                    ]
+                },
+                {
+                    "contentText": "Yeni Halo oyunu, Methodical Games’ten gelecek.",
+                    "contentLink": [
+                        "https://variety.com/2026/gaming/news/halo-new-game-studio-methodical-activision-xbox-1236964249/"
+                    ]
+                },
+                {
+                    "contentText": "Witcher 4 ile Playstation arasında anlaşma.",
+                    "contentLink": [
+                        "https://www.purexbox.com/news/2026/11/the-witcher-4-dev-signs-new-agreements-with-sony-but-what-does-it-mean-for-xbox"
+                    ]
+                },
+                {
+                    "contentText": "Xbox Achievements sisteminde yeni düzenlemeler.",
+                    "contentLink": [
+                        "https://www.purexbox.com/news/2026/12/xbox-achievements-are-changing-smaller-games-could-launch-with-less-than-1000g"
+                    ]
+                },
+                {
+                    "contentText": "Hero Concept, Intercept Course’ı duyurdu.",
+                    "contentLink": [
+                        "https://www.youtube.com/watch?v=wgO_B21gD4A"
+                    ]
+                },
+                {
+                    "contentText": "Yerli oyun arenasında simulasyon farkı: Paladin HC",
+                    "contentLink": [
+                        "https://store.steampowered.com/app/5295290/Paladin_HC/"
+                    ]
+                }
+            ]
         }
     ]
 }
