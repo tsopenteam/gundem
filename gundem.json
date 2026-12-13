@@ -135146,6 +135146,124 @@
                     ]
                 }
             ]
+        },
+        {
+            "year": "2026",
+            "count": 49,
+            "totalCount": 814,
+            "uploadDate": "13.12.2026",
+            "podcastLink": "https://teknoseyir.com/yuklemeler/podcast/2026/12/hgd_814_ses.mp3",
+            "videoLink": "https://www.youtube.com/watch?v=QC-AoawE25U",
+            "siteLink": "https://teknoseyir.com/haftalik-gundem-degerlendirmesi-814",
+            "rangeFirstDate": "07.12.2026",
+            "rangeLastDate": "12.12.2026",
+            "podcastTime": 1802,
+            "titlePodcast": "Teknoseyir Haftalık Gündem Değerlendirmesi 2026/49 (7 - 12 Aralık 2026)",
+            "explanationPodcast": "",
+            "content": [
+                {
+                    "contentText": "Micron, tüm NAND bellek üretimini de veri merkezlerine kaydırıyor.",
+                    "contentLink": [
+                        "https://karlobag.eu/en/technology/micron-shifts-nand-production-to-data-centers-as-it-nearly-exits-the-mobile-nand-yyk7o/"
+                    ]
+                },
+                {
+                    "contentText": "Dünyada Flash bellek fiyatlarında ciddi düşüş.",
+                    "contentLink": [
+                        "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027/?fbclid=Iwb21leAWGp-RjbGNrBYan3GV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf6PWrDxIwdEt5LhOJNtFlx36LOHYo0N6BPKb-5mNF-uydFBD0l-FYUzF9pNI_aem_fNXuxd83SfK8gGYEdjvFyg"
+                    ]
+                },
+                {
+                    "contentText": "Nestle hack kurbanı. Korsanlar 80 Milyon $ talep ediyor.",
+                    "contentLink": [
+                        "https://www.euronews.com/2026/12/10/nestle-probes-data-breach-as-hackers-demand-80m-ransom-in-crypto"
+                    ]
+                },
+                {
+                    "contentText": "G.Skill web sitesine sızan korsanlar, kullanıcılara tuzaklı yazılım indirtti.",
+                    "contentLink": [
+                        "https://www.pcmag.com/news/gskills-site-appears-to-have-been-hijacked-to-serve-malware?link_source=ta_first_comment&taid=6b138636e177770001be4c69&utm_campaign=trueAnthem%3A%20Trending%20Content&utm_medium=trueAnthem&utm_source=facebook&fbclid=Iwb21leAWCLuFjbGNrBYIu1WV4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEf9e_s5QvrLmLdCgsQ5B8pkfj_NozAOVZ2MVR3dt0MLRqyOrBIiJzn2nl_R00_aem_VcrvN_Z0OvfdsIcF245iiw"
+                    ]
+                },
+                {
+                    "contentText": "Türkçe büyük dil modeli Bilge kullanıma sunuldu.",
+                    "contentLink": [
+                        "http://bilge.gov.tr/"
+                    ]
+                },
+                {
+                    "contentText": "Time dergisinin “Yılın Kişisi” Dario Amodei oldu.",
+                    "contentLink": [
+                        "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/"
+                    ]
+                },
+                {
+                    "contentText": "Bilgisayar ve telefon pazarları, 2027 yılında küçülmeyi sürdürecek.",
+                    "contentLink": [
+                        "https://finance.yahoo.com/technology/article/the-smartphone-and-pc-market-will-continue-to-collapse-in-2027-181346779.html"
+                    ]
+                },
+                {
+                    "contentText": "Kodak, mikrofilm üretimini yeniden başlatıyor.",
+                    "contentLink": [
+                        "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+                    ]
+                },
+                {
+                    "contentText": "Intel işlemcilerde yeni bir hata belirlendi, çözüm beklenmiyor.",
+                    "contentLink": [
+                        "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"
+                    ]
+                },
+                {
+                    "contentText": "Teamviewer’da önemli güvenlik açığı.",
+                    "contentLink": [
+                        "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/"
+                    ]
+                },
+                {
+                    "contentText": "Microsoft, Firewire’ı emekliliğe ayırdı.",
+                    "contentLink": [
+                        "https://www.pcworld.com/article/3306535/microsoft-has-classified-these-usb-standards-and-drivers-as-obsolete-here-are-the-implications-for-users.html"
+                    ]
+                },
+                {
+                    "contentText": "Microsoft, 2027 yılında PC’lerden daha çok oyun performansı elde edecek.",
+                    "contentLink": [
+                        "https://www.digitalfoundry.net/news/2026/12/microsoft-promises-more-gaming-performance-from-the-pcs-people-already-own-in-2027"
+                    ]
+                },
+                {
+                    "contentText": "Windows XP’nin efsane duvar kağıdının fotoğrafçısı Charles O'Rear öldü.",
+                    "contentLink": [
+                        "https://www.theregister.com/offbeat/2026/12/07/windows-xp-desktop-photog-passes-on-to-greener-pastures/5315097"
+                    ]
+                },
+                {
+                    "contentText": "NVIDIA Reflex 2 sonunda kullanıma sunuldu.",
+                    "contentLink": [
+                        "https://www.digitalfoundry.net/news/2026/12/nvidias-latency-reducing-reflex-2-tech-finally-arrives-in-the-finals-nearly-two-years-after-its-first-reveal"
+                    ]
+                },
+                {
+                    "contentText": "The Game Awards 2026 ödülleri, sahiplerini buldu.",
+                    "contentLink": [
+                        "https://thegameawards.com/"
+                    ]
+                },
+                {
+                    "contentText": "CD Projekt Red, dünyayı fethedecek.",
+                    "contentLink": [
+                        "https://www.gamespot.com/articles/cyberpunk-2-studio-aiming-to-conquer-the-world-and-avoid-getting-acquired/"
+                    ]
+                },
+                {
+                    "contentText": "Çin, Ubisoft ortaklığını arttırıyor.",
+                    "contentLink": [
+                        "https://variety.com/2026/gaming/news/tencent-investment-ubisoft-ownership-vantage-studios-1236970150/"
+                    ]
+                }
+            ]
         }
     ]
 }
