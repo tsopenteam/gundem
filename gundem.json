@@ -135264,6 +135264,110 @@
                     ]
                 }
             ]
+        },
+        {
+            "year": "2026",
+            "count": 50,
+            "totalCount": 815,
+            "uploadDate": "19.12.2026",
+            "podcastLink": "https://teknoseyir.com/yuklemeler/podcast/2026/12/hgd_815_ses.mp3",
+            "videoLink": "https://www.youtube.com/watch?v=pyIvqdgxGbU",
+            "siteLink": "https://teknoseyir.com/haftalik-gundem-degerlendirmesi-815",
+            "rangeFirstDate": "14.12.2026",
+            "rangeLastDate": "19.12.2026",
+            "podcastTime": 1761,
+            "titlePodcast": "Teknoseyir Haftalık Gündem Değerlendirmesi 2026/50 (14 - 19 Aralık 2026)",
+            "explanationPodcast": "",
+            "content": [
+                {
+                    "contentText": "ASUS ExpertBook A7 etkinliği, İstanbul’da gerçekleşti.",
+                    "contentLink": []
+                },
+                {
+                    "contentText": "Anakart üreticileri, yeni Intel işlemcilere hazırlanıyor.",
+                    "contentLink": [
+                        "https://wccftech.com/memory-psu-cooler-manufacturers-gear-up-for-intel-nova-lake-cpus/"
+                    ]
+                },
+                {
+                    "contentText": "Bir sonraki Windows, UEFI olmayan sistemleri desteklemeyecek.",
+                    "contentLink": [
+                        "https://www.windowscentral.com/microsoft/windows-11/microsoft-warns-that-the-next-version-of-windows-will-no-longer-boot-on-pcs-with-a-legacy-bios-uefi-firmware-now-a-hard-requirement-from-2027"
+                    ]
+                },
+                {
+                    "contentText": "KB5135566 numaralı Windows 11 güncellenmesi sorun çıkartıyorsa, Windows’u yeniden kurmak gerekebilir.",
+                    "contentLink": [
+                        "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+                    ]
+                },
+                {
+                    "contentText": "Bellek ve depolama fiyatlarındaki düşüş sürüyor, ancak halen kullanıcı fiyatlarında düşüş yok.",
+                    "contentLink": [
+                        "https://wccftech.com/server-ddr5-memory-spot-prices-have-plummeted-by-nearly-40-from-their-peak-but-pc-gamers-are-still-waiting-for-cheaper-ram/"
+                    ]
+                },
+                {
+                    "contentText": "Fiyatlardaki yükseliş durunca, bellek üreticileri genişleme planlarını askıya aldı.",
+                    "contentLink": [
+                        "https://www.tweaktown.com/news/115241/samsung-sk-hynix-and-micron-reportedly-reconsider-nand-expansion-plans-as-prices-tumble/index.html?utm_source=newsletter&utm_campaign=newsletter"
+                    ]
+                },
+                {
+                    "contentText": "Mediatek yongasını kullanan routerlarda Wi-Fi şifreleri aşılabiliyor.",
+                    "contentLink": [
+                        "https://www.notebookcheck.net/Wi-Fi-password-may-not-protect-some-MediaTek-powered-Asus-TP-Link-and-Xiaomi-routers.1476091.0.html"
+                    ]
+                },
+                {
+                    "contentText": "Burgan Bank’tan veri sızıntısı.",
+                    "contentLink": [
+                        "https://www.kvkk.gov.tr/Icerik/9269/kamuoyu-duyurusu-veri-ihlali-bildirimi-burgan-bank-a-s"
+                    ]
+                },
+                {
+                    "contentText": "Güvenlik yazılımları üreten Trend Micro da hack kurbanı.",
+                    "contentLink": [
+                        "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
+                    ]
+                },
+                {
+                    "contentText": "GeForce Now’a HDR terfisi",
+                    "contentLink": [
+                        "https://www.whathifi.com/tv-home-cinema/televisions/hdr10-comes-to-geforce-now-gaming-service-in-a-blow-to-dolby-vision"
+                    ]
+                },
+                {
+                    "contentText": "Lenovo, Legion Go’nun Intel işlemcili modelini hazırlıyor.",
+                    "contentLink": [
+                        "https://www.windowslatest.com/2026/12/15/exclusive-lenovos-first-intel-gaming-handheld-is-a-legion-go-gen-2-with-up-to-arc-g3-extreme-the-same-8-8-inch-oled-and-new-tmr-sticks/"
+                    ]
+                },
+                {
+                    "contentText": "Playstation 6, Sony’nın kendi neural rendering teknolojisini kullanacak.",
+                    "contentLink": [
+                        "https://wccftech.com/sony-patents-own-take-nvidia-dlss-ray-reconstruction-neural-rendering-playstation-6/amp/"
+                    ]
+                },
+                {
+                    "contentText": "Formula 1’de CPU’dan GPU’ya geçiş başlıyor.",
+                    "contentLink": [
+                        "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition"
+                    ]
+                },
+                {
+                    "contentText": "Suudi Arabistan, Savvy Entertainment’i kurdu.",
+                    "contentLink": [
+                        "https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095/"
+                    ]
+                },
+                {
+                    "contentText": "Bungie, Marathon’da şansını bir daha deneyecek.",
+                    "contentLink": [
+                        "https://www.bungie.net/7/en/News/Article/marathon_free_starter_edition_announcement"
+                    ]
+                }
+            ]
         }
     ]
 }
