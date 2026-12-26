@@ -135368,6 +135368,112 @@
                     ]
                 }
             ]
+        },
+        {
+            "year": "2026",
+            "count": 51,
+            "totalCount": 816,
+            "uploadDate": "26.12.2026",
+            "podcastLink": "https://teknoseyir.com/yuklemeler/podcast/2026/12/hgd_816_ses.mp3",
+            "videoLink": "https://www.youtube.com/watch?v=0Ds2kzjE0z4",
+            "siteLink": "https://teknoseyir.com/haftalik-gundem-degerlendirmesi-816",
+            "rangeFirstDate": "21.12.2026",
+            "rangeLastDate": "26.12.2026",
+            "podcastTime": 1902,
+            "titlePodcast": "Teknoseyir Haftalık Gündem Değerlendirmesi 2026/51 (21 - 26 Aralık 2026)",
+            "explanationPodcast": "",
+            "content": [
+                {
+                    "contentText": "Habercilikte YZ kullanımına sınırlama getiriliyor.",
+                    "contentLink": [
+                        "https://www.aa.com.tr/tr/teyithatti/aktuel/habercilikte-yapay-zeka-kullanimina-sinirlama-getirildi/1820897"
+                    ]
+                },
+                {
+                    "contentText": "Türkiye cep telefonu pazarında %19 daralma.",
+                    "contentLink": [
+                        "https://btdunyasi.net/turkiyede-cep-telefonu-pazarinda-yuzde-19luk-daralma/"
+                    ]
+                },
+                {
+                    "contentText": "Hollanda, Meta’nın akıllı gözlüklerini yasakladı.",
+                    "contentLink": [
+                        "https://www.bbc.com/news/articles/cqdrrd642v36o"
+                    ]
+                },
+                {
+                    "contentText": "Meta, sadece internetten kitap indirmekle değil, dağıtmakla da suçlanıyor.",
+                    "contentLink": [
+                        "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months"
+                    ]
+                },
+                {
+                    "contentText": "Meta’nın kitap indirmekte yararlandığı Anna’s Archive kapandı.",
+                    "contentLink": [
+                        "https://www.techradar.com/tech/the-annas-archive-shadow-library-shutdown-shows-its-one-copyright-rule-for-some-and-quite-another-for-anthropic-and-meta"
+                    ]
+                },
+                {
+                    "contentText": "Microsoft, Windows 11’in SSD desteğini geliştirecek.",
+                    "contentLink": [
+                        "https://wccftech.com/microsoft-is-bringing-native-nvme-support-to-windows-11-promising-faster-ssd-performance-lower-cpu-overhead-and-better-slc-caching/?fbclid=IwY2xjawWaYN1leHRuA2FlbQIxMABwZG9mBWJyaWQRMXY4aXRxR0M0VFJLTlhFeVZzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf-rb7-BNN-nf5iQZlVVxnKnrxb0q9-Q0wMI8Th4cSLEGdMR4LX8i6qJgn6mA_aem_E4zMBTgJcGkF_chr_eBJvQ"
+                    ]
+                },
+                {
+                    "contentText": "Fransiz gazetecilerin bilgileri çalındı.",
+                    "contentLink": [
+                        "https://frenchbreaches.com/en/alertes/ccijp-hack-press-card-data-leak-journalists-mxx3vbw8s4n1ardpstg"
+                    ]
+                },
+                {
+                    "contentText": "Avustralya devleti de hack kurbanı.",
+                    "contentLink": [
+                        "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+                    ]
+                },
+                {
+                    "contentText": "TP-Link, Amerika’da isim değiştiriyor.",
+                    "contentLink": [
+                        "https://www.tomshardware.com/networking/routers/tp-link-systems-changes-name-to-arqorem-in-desperate-effort-to-skirt-us-router-ban-parent-company-cites-confusion-over-chinese-ties-for-rebrand"
+                    ]
+                },
+                {
+                    "contentText": "Intel: “Bir müşterimiz yaklaşık 2.2 Milyar $’lık GPU siparişi verdi, ikinci müşteri yolda”",
+                    "contentLink": [
+                        "https://wccftech.com/intel-ceo-one-customer-has-committed-nearly-2-2-billion-to-crescent-island-gpus/"
+                    ]
+                },
+                {
+                    "contentText": "Eski AMD işlemcilere derleyici dopingi.",
+                    "contentLink": [
+                        "https://wccftech.com/amd-piledriver-cpus-like-the-fx-8370e-gain-up-to-6-5x-in-specific-tests-with-proposed-gcc-patches/"
+                    ]
+                },
+                {
+                    "contentText": "1Password, çalışanların Linux kullanmasını yasaklıyor.",
+                    "contentLink": [
+                        "https://www.techradar.com/pro/security/1password-drops-linux-computers-following-data-breach-caused-by-fake-job-interview-after-discovering-they-dont-have-the-necessary-security-tools"
+                    ]
+                },
+                {
+                    "contentText": "Amerika’da FTC, Roblox’u dava ediyor.",
+                    "contentLink": [
+                        "https://www.bbc.com/news/articles/c6zxxg4n80wvo"
+                    ]
+                },
+                {
+                    "contentText": "Brotato, Steam Workshop özelliğini kapattı.",
+                    "contentLink": [
+                        "https://store.steampowered.com/news/app/1942280/view/759583093144160597"
+                    ]
+                },
+                {
+                    "contentText": "Saber Interactive: Mass Effect haklarını almayı çok isteriz.",
+                    "contentLink": [
+                        "https://mp1st.com/news/saber-interactive-love-to-consider-acquiring-mass-effect"
+                    ]
+                }
+            ]
         }
     ]
 }
